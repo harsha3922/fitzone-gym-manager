@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep FitZone demo types and sample records in `src/features/fitzone/` so the interface can later swap its data source without rewriting view logic.
